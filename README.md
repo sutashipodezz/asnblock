@@ -38,7 +38,7 @@ The default configuration produced about 138,000 IPv4 and 96,000 IPv6 ranges on
 Requires Python 3.8+, `curl`, `ipset`, `iptables` and optionally nginx.
 
 ```sh
-git clone https://github.com/sutashipodezz/blokni-bubaka.git && cd blokni-bubaka
+git clone https://github.com/sutashipodezz/asnblock.git && cd asnblock
 sudo install -m 750 asnblock.py /usr/local/sbin/
 sudo mkdir -p /etc/asnblock && sudo cp config/* /etc/asnblock/
 sudoedit /etc/asnblock/protect                 # your address, required

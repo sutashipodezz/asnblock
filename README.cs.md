@@ -36,7 +36,7 @@ Výchozí nastavení dalo 30. 12. 2026 zhruba 138 000 rozsahů IPv4 a 96 000 roz
 Potřebuješ Python 3.8+, `curl`, `ipset`, `iptables` a případně nginx.
 
 ```sh
-git clone https://github.com/sutashipodezz/blokni-bubaka.git && cd blokni-bubaka
+git clone https://github.com/sutashipodezz/asnblock.git && cd asnblock
 sudo install -m 750 asnblock.py /usr/local/sbin/
 sudo mkdir -p /etc/asnblock && sudo cp config/* /etc/asnblock/
 sudoedit /etc/asnblock/protect                 # tvoje adresa, povinné
