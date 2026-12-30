@@ -1,0 +1,12 @@
+[Unit]
+Description=Restore ASN block list at boot
+After=ufw.service
+ConditionPathExists=/etc/asnblock/ipset.save
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/asnblock.py --boot
+
+[Install]
+WantedBy=multi-user.target

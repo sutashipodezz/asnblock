@@ -1,0 +1,4 @@
+# Address lists to block, one URL per line (one network per line in the file)
+https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt
+https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv6.txt
+https://check.torproject.org/torbulkexitlist

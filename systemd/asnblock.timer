@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily ASN block list update
+
+[Timer]
+OnCalendar=*-*-* 02:30
+RandomizedDelaySec=1h
+Persistent=true
+
+[Install]
+WantedBy=timers.target

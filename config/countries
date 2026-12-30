@@ -1,0 +1,72 @@
+# Two-letter codes. Blocks every ASN registered there, wherever its servers are.
+# This says nothing about the people living there. Remove what you don't want.
+
+# Rated "Not Free" by Freedom House, Freedom in the World 2026 (score of 100)
+# https://freedomhouse.org/country/scores
+AE  # United Arab Emirates, 18
+AF  # Afghanistan, 8
+AO  # Angola, 28
+AZ  # Azerbaijan, 6
+BF  # Burkina Faso, 20
+BH  # Bahrain, 12
+BI  # Burundi, 13
+BN  # Brunei, 27
+BY  # Belarus, 7
+CD  # Democratic Republic of the Congo, 18
+CF  # Central African Republic, 5
+CG  # Republic of the Congo, 17
+CM  # Cameroon, 15
+CN  # China, 9
+CU  # Cuba, 9
+DJ  # Djibouti, 24
+DZ  # Algeria, 31
+EG  # Egypt, 18
+ER  # Eritrea, 3
+ET  # Ethiopia, 18
+GA  # Gabon, 25
+GN  # Guinea, 28
+GQ  # Equatorial Guinea, 5
+HT  # Haiti, 22
+IQ  # Iraq, 31
+IR  # Iran, 10
+KG  # Kyrgyzstan, 25
+KH  # Cambodia, 22
+KP  # North Korea, 3
+KW  # Kuwait, 30
+KZ  # Kazakhstan, 23
+LA  # Laos, 13
+LY  # Libya, 10
+ML  # Mali, 21
+MM  # Myanmar, 4
+NE  # Niger, 27
+NI  # Nicaragua, 14
+OM  # Oman, 24
+QA  # Qatar, 25
+RU  # Russia, 12
+RW  # Rwanda, 21
+SA  # Saudi Arabia, 9
+SD  # Sudan, 1
+SO  # Somalia, 8
+SS  # South Sudan, 0
+SY  # Syria, 10
+SZ  # Eswatini, 17
+TD  # Chad, 15
+TH  # Thailand, 33
+TJ  # Tajikistan, 5
+TM  # Turkmenistan, 1
+TR  # Turkey, 32
+TZ  # Tanzania, 28
+UG  # Uganda, 33
+UZ  # Uzbekistan, 12
+VE  # Venezuela, 13
+VN  # Vietnam, 20
+YE  # Yemen, 10
+ZW  # Zimbabwe, 25
+
+# Territories of China, rated separately (Hong Kong 41, "Partly Free")
+HK
+MO
+
+# Personal choice, not based on the rating: the United States is rated "Free".
+# Also blocks Googlebot, GitHub webhooks, link previews and many company networks.
+US

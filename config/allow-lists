@@ -1,0 +1,6 @@
+# Address lists that are never blocked, one URL per line
+# Cloudflare: required when your sites run behind it
+https://www.cloudflare.com/ips-v4
+https://www.cloudflare.com/ips-v6
+# iCloud Private Relay: ordinary Safari users
+https://mask-api.icloud.com/egress-ip-ranges.csv
