@@ -1,4 +1,4 @@
-# asnblock
+# asnblock: blokování zemí, hostingů, VPN a Toru na Linuxu podle ASN
 
 [English](README.md)
 
@@ -6,8 +6,18 @@ Blokuje na linuxovém serveru celé sítě, ne jednotlivé adresy: podle země, 
 síť (ASN) registrovaná, podle čísla ASN a podle veřejných seznamů VPN a Toru.
 Zachytí tak i poskytovatele, který má servery v jiné zemi, než kde je registrovaný.
 
+Jeden soubor v Pythonu bez balíčků z pipu, IPv4 i IPv6, denní aktualizace přes systemd timer.
+Výchozí nastavení dalo 30. 12. 2026 zhruba 138 000 rozsahů IPv4 a 96 000 rozsahů IPv6.
+
 - **Firewall:** `ipset` + `iptables`, nová příchozí spojení na všech portech
 - **nginx:** proměnná `$asn_blocked` podle skutečné IP, funguje i za Cloudflare
+
+## K čemu se hodí
+
+- **Geoblokace serveru** bez účtu a licenčního klíče ke GeoIP databázi
+- **Blokování cloudů a hostingů**, odkud často chodí boti a skenery
+- **Blokování adres VPN a Toru** ve firewallu i v nginx
+- **Weby za Cloudflare**, kde firewall vidí jen adresy Cloudflare
 
 ## Než to spustíš
 
@@ -26,6 +36,7 @@ Zachytí tak i poskytovatele, který má servery v jiné zemi, než kde je regis
 Potřebuješ Python 3.8+, `curl`, `ipset`, `iptables` a případně nginx.
 
 ```sh
+git clone https://github.com/sutashipodezz/blokni-bubaka.git && cd blokni-bubaka
 sudo install -m 750 asnblock.py /usr/local/sbin/
 sudo mkdir -p /etc/asnblock && sudo cp config/* /etc/asnblock/
 sudoedit /etc/asnblock/protect                 # tvoje adresa, povinné

@@ -1,4 +1,4 @@
-# asnblock
+# asnblock: block countries, hosting providers, VPNs and Tor on Linux by ASN
 
 [Česky](README.cs.md)
 
@@ -7,8 +7,19 @@ where the network (ASN) is registered, by ASN, and by public VPN and Tor lists.
 This also catches providers whose servers are in a different country from the one
 they are registered in.
 
+One Python file with no pip packages, IPv4 and IPv6, refreshed daily by a systemd timer.
+The default configuration produced about 138,000 IPv4 and 96,000 IPv6 ranges on
+2026-12-30.
+
 - **Firewall:** `ipset` + `iptables`, new inbound connections on every port
 - **nginx:** an `$asn_blocked` variable based on the real client IP, also behind Cloudflare
+
+## When it helps
+
+- **Geoblocking a server** without a GeoIP account or licence key
+- **Blocking cloud and hosting networks** that bots and scanners often run from
+- **Blocking VPN and Tor exit addresses** in the firewall and in nginx
+- **Sites behind Cloudflare**, where the firewall sees only Cloudflare's addresses
 
 ## Before you run it
 
@@ -27,6 +38,7 @@ they are registered in.
 Requires Python 3.8+, `curl`, `ipset`, `iptables` and optionally nginx.
 
 ```sh
+git clone https://github.com/sutashipodezz/blokni-bubaka.git && cd blokni-bubaka
 sudo install -m 750 asnblock.py /usr/local/sbin/
 sudo mkdir -p /etc/asnblock && sudo cp config/* /etc/asnblock/
 sudoedit /etc/asnblock/protect                 # your address, required
